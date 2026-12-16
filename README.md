@@ -112,10 +112,10 @@ The application uses Neon PostgreSQL to store patient records persistently.
 ![Dashboard](Dashboard.png)
 
 ### Add Patient
-![Add Patient](Add_newPatient.png)
+![Add_new Patient](Add_new Patient.png)
 
 ## List Of Patients
-![List Of Patients](ListOfPatients.png)
+![List Of Patients](List Of Patients.png)
 
 ### Department_filter
 ![Department_filter](Department_filter.png)
