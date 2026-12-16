@@ -106,8 +106,25 @@ The application uses Neon PostgreSQL to store patient records persistently.
 
 ## Screenshots
 
-Add screenshots of the application interface and its features here.
+## Screenshots
 
+### Dashboard
+![Dashboard](Dashboard.png)
+
+### Add Patient
+![Add Patient](Add_newPatient.png)
+
+## List Of Patients
+![List Of Patients](ListOfPatients.png)
+
+### Department_filter
+![Department_filter](Department_filter.png)
+
+### Doctor Filter
+![Doctor filter](Doctor_filter.png)
+
+## Ward filter
+![Ward_filter](Ward_filter.png)
 ## Repository
 
 https://github.com/jkkruthi-max/DScribe-Patient-Admission-Management
