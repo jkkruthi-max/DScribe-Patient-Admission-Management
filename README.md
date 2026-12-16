@@ -115,7 +115,7 @@ The application uses Neon PostgreSQL to store patient records persistently.
 ![Add Patient](Add_new Patient.png)
 
 ## List Of Patients
-![List Of Patients](List Of Patients.png)
+![List Of Patients.png](ListOfPatients.png)
 
 ### Department_filter
 ![Department_filter](Department_filter.png)
@@ -126,5 +126,6 @@ The application uses Neon PostgreSQL to store patient records persistently.
 ## Ward filter
 ![Ward_filter](Ward_filter.png)
 ## Repository
+List Of Patients.png
 
 https://github.com/jkkruthi-max/DScribe-Patient-Admission-Management
